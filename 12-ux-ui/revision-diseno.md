@@ -121,7 +121,7 @@ Además, Configuración cobra **por estación o tratamiento** ($180.000/estació
 - **Diseño:** DESIGN.md pide la barra lateral del admin en gris oscuro, pero las pantallas la muestran clara. Al construir, seguir las pantallas o actualizar DESIGN.md.
 - El **campo de contraseña** de los logins es un bloque gris (es un mock y hay que construirlo como campo real).
 - En el Detalle de orden del admin aparecen detalles técnicos de relleno ("blockchain interna", "SIVIGILA 2026-992", "RFC-3161"). Construir solo lo que el negocio necesita.
-- La regla de **liberar certificados cuando se paga la factura** (aparece en Facturación) es una decisión de negocio por confirmar.
+- La regla de **liberar certificados cuando se paga la factura** (aparece en Facturación): **resuelto**, el certificado se entrega sin importar el pago (RN-DOC-04, decisión del 2026-11-28).
 
 ---
 
@@ -139,7 +139,7 @@ Además, Configuración cobra **por estación o tratamiento** ($180.000/estació
 | Institucional | Mensual (12 al año) | 180 días |
 | Agroindustrial | Mensual (12 al año) | 180 días |
 
-5. **Responsable técnico que firma:** **por confirmar**. Se usa "Ing. Mauricio Restrepo" como dato de prueba, editable en Configuración.
+5. **Responsable técnico que firma:** definido por el dueño el 2026-11-29 y configurado en Configuración (el seed conserva un nombre de prueba).
 
 ---
 

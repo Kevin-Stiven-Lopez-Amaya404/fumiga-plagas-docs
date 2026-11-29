@@ -74,7 +74,7 @@ refresh_token     id, user_id, token_hash, expires_at, revoked_at
 ## Datos semilla
 **Esta es la única fuente** de datos de demostración. Corrige las contradicciones de Stitch (ver [12-ux-ui](../12-ux-ui/revision-diseno.md)).
 
-**Empresa:** Fumiga Plagas S.A.S. · NIT 901.884.210-9 · Bogotá · responsable técnico: Ing. Mauricio Restrepo (por confirmar).
+**Empresa:** Fumiga Plagas S.A.S. · NIT 901.884.210-9 · Bogotá · responsable técnico: definido por el dueño, se configura en el portal (Configuración).
 
 **Usuarios:** Juan Ramírez (admin) · Carlos Mendoza, Jefe de Mantenimiento de Empresa Ejemplo (cliente, ve Bodega 42 y Sede Norte) · Laura Gómez, Jefe de Calidad de Industrias Alimenticias (cliente).
 
