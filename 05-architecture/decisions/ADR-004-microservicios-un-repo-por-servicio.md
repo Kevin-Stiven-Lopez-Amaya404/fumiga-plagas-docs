@@ -18,14 +18,16 @@ ADR-001 eligió un monolito modular en un solo repositorio. El 2026-11-29 el due
 |---|---|---|
 | `fumiga-plagas-docs` | Esta documentación (fuente de verdad) | – |
 | `fumiga-plagas-contracts` | OpenAPI por servicio | – |
-| `fumiga-plagas-infra` | Docker Compose: Postgres, Liquibase por servicio, gateway | 8080 |
+| `fumiga-plagas-infra` | Docker Compose: Postgres, RabbitMQ, Liquibase por servicio, gateway | 8080 |
 | `fumiga-plagas-iam-db` / `fumiga-plagas-iam-service` | Identidad y acceso, JWT | 8091 |
 | `fumiga-plagas-customers-db` / `fumiga-plagas-customers-service` | Clientes, sedes, planes, estaciones | 8092 |
-| `fumiga-plagas-operations-db` / `fumiga-plagas-operations-service` | Técnicos, productos, órdenes, app de campo | 8093 |
+| `fumiga-plagas-operations-db` / `fumiga-plagas-operations-service` | Técnicos, productos, órdenes, alertas, tablero, app de campo | 8093 |
+| `fumiga-plagas-documents-db` / `fumiga-plagas-documents-service` | Certificados PDF con QR, verificación pública, datos de la empresa | 8094 |
+| `fumiga-plagas-billing-db` / `fumiga-plagas-billing-service` | Cuentas de cobro mensuales y pagos | 8095 |
 | `fumiga-plagas-web` | Portal del administrador | 5173 |
 | `fumiga-plagas-mobile` | App de técnico y cliente | 8081 (Expo web) |
 
-Los dominios que faltan (`documents`, `billing`) nacen igual: `fumiga-plagas-<dominio>-db` + `fumiga-plagas-<dominio>-service` + ruta en el gateway.
+Así nacieron `documents` y `billing` (2026-11-29): `fumiga-plagas-<dominio>-db` + `fumiga-plagas-<dominio>-service` + ruta en el gateway. Los eventos entre servicios se describen en [ADR-005](ADR-005-eventos-rabbitmq.md).
 
 ## Consecuencias
 - (+) Cada servicio se construye, prueba y despliega solo; los límites del dominio quedan forzados por la red.
