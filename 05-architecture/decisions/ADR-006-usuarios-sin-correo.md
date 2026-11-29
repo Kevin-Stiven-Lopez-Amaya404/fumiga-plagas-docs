@@ -1,6 +1,6 @@
 # ADR-006: Alta de usuarios con clave temporal mientras no haya correo
 
-**Estado:** ACEPTADO (provisional) · **Fecha:** 2026-11-29
+**Estado:** REEMPLAZADO por [ADR-007](ADR-007-correo-y-notifications.md) (se conserva como respaldo con `FUMIGA_MAIL_ENABLED=false`) · **Fecha:** 2026-11-29
 
 ## Contexto
 RN-IAM-04 pide alta **por invitación** (enlace por correo) y HU-IAM-001 recuperar la clave por correo. El dueño aún no ha elegido proveedor de correo (SendGrid, Amazon SES, SMTP…). Sin usuarios no se puede usar la app del técnico ni el portal del cliente.
