@@ -16,6 +16,7 @@ Las reglas tienen un ID para que las HU y las pruebas las puedan citar (`RN-OPS-
 | RN-CUS-03 | Un cliente **inactivo** no puede recibir órdenes nuevas. Las órdenes ya programadas se cancelan o se reasignan al desactivarlo. |
 | RN-CUS-04 | Un cliente tiene como máximo **un contrato vigente**. |
 | RN-CUS-05 | Estados de una estación: Activa, Dañada, Faltante, Retirada. Una estación Retirada no entra en las órdenes nuevas. |
+| RN-CUS-06 | *(Nueva)* Cada sede puede tener un **plano** (imagen PNG, JPEG o WebP de hasta 5 MB). La posición de cada estación se guarda en **por mil** del ancho y del alto del plano (0 a 1000), así no depende del tamaño de la pantalla. |
 
 ### Planes (decisión del 2026-11-28)
 | Plan | Frecuencia | Vigencia del certificado |
