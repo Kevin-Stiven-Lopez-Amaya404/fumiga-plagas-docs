@@ -1,6 +1,6 @@
 # ADR-003: App del técnico sin conexión
 
-**Estado:** PROPUESTO · **Fecha:** 2026-11-28
+**Estado:** ACEPTADO (2026-11-29, al construir R2) · **Fecha:** 2026-11-28
 
 ## Contexto
 Los técnicos trabajan en bodegas, sótanos y zonas rurales (por ejemplo, la piscícola en Neiva), donde casi nunca hay señal. Una orden no puede quedar a medias por falta de internet (RNF-01).

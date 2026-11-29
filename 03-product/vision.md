@@ -9,11 +9,12 @@
 - Ninguna orden se asigna a un técnico con CAP vencido.
 - Las alertas críticas se atienden en menos de 24 h.
 
-## Estado (2026-11-28)
+## Estado (2026-11-29)
 | Entrega | Estado | Pendiente dentro de la entrega |
 |---|---|---|
 | **R0** Base técnica | ✅ Hecho | HU-ADM-002 (invitar usuarios) y HU-IAM-001 (recuperar contraseña): requieren envío de correo |
 | **R1** Clientes, estaciones, técnicos y productos | ✅ Hecho (HU-ADM-003…007) | Imagen del plano de la sede (por ahora solo se guarda la posición X/Y), PDF del contrato (requiere MinIO), crear el acceso al portal al dar de alta un cliente (depende de HU-ADM-002), contratos OpenAPI de `customers` y `operations` (solo existe `iam.yaml`) |
+| **R2** Órdenes, agenda y servicio en campo | ✅ Hecho (HU-ADM-008…010, HU-TEC-002…009). Backend en `fumiga-plagas-operations-service`, agenda y detalle en `fumiga-plagas-web`, app del técnico sin conexión en `fumiga-plagas-mobile` | Probar en un teléfono físico (cámara y QR reales); contrato OpenAPI de `operations`; copiar fotos a almacenamiento permanente del teléfono (hoy esperan en caché) |
 
 ## Backlog por épicas y entregas
 | Entrega | Épica | Dominio | Resultado |
