@@ -73,3 +73,16 @@ El flujo principal ya funciona de punta a punta: el administrador crea la orden 
 |---|---|
 | 2. Diseño con la marca | Componentes visuales al estilo Stitch con el logo y la paleta; técnico: Mis órdenes con filtros e historial, detalle con EPP verificable, galería de fotos, resumen de cierre, sincronización por orden; cliente: Inicio con gráfico y aviso de alertas, filtros, Reportes con fotos, Alertas con foto, Indicadores, Perfil con datos de la empresa y WhatsApp. Fotos permanentes (punto 1). |
 | 3. Seguimiento y avisos | "Voy en camino", ubicación durante la visita, mapa OpenStreetMap para el cliente y para la web, notificaciones al celular. |
+
+## 6. Estado (2026-11-30, noche)
+
+| Qué | PR | Estado |
+|---|---|---|
+| App del técnico al diseño de Stitch: Mis órdenes con filtros e historial, EPP verificable, galería de fotos, fotos permanentes, cierre con resumen, sincronización por orden | mobile #9 | Hecho, revisado en navegador |
+| App del cliente al diseño de Stitch: Inicio con gráfico y alertas, filtros, reportes, alertas con detalle e historial, Indicadores, Perfil con Llamar / WhatsApp | mobile #10 (sobre #9) | Hecho, revisado en navegador |
+| API para el cliente: su empresa (`/customers/mine`), contacto público (`/public/company`), fotos e indicadores por especie | customers #6, documents #6, operations #10 | Hecho; SQL validado en Postgres |
+| Seguimiento en vivo: "Voy en camino", ubicación solo durante la visita, mapa OSM para el cliente | mobile #11 (sobre #10), operations #11 (sobre #10), operations-db #2 | Hecho; falta probar GPS en teléfono real |
+| Técnicos en ruta en el dashboard web | web #6 | Hecho, revisado en navegador |
+| Correo al cliente "el técnico va en camino" | notifications #3 | Hecho, con prueba |
+
+**Pendiente:** notificaciones al celular (push; requiere cuenta de Expo), calificación del servicio, ubicación en segundo plano (hoy solo con la app abierta), APK y prueba en teléfono real.
