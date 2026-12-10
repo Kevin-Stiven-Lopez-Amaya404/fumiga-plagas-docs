@@ -44,7 +44,7 @@ Formato: **HU-ROL-NNN**. Cada HU se detalla con la plantilla del final al moment
 | HU-CLI-004 | Ver mis alertas y pedir una revisión | RN-OPS-08, 09 | R4 | Alertas |
 | HU-CLI-005 | Ver los indicadores de mis sedes | — | R3 | Indicadores |
 | HU-CLI-006 | Solicitar un servicio | — | R4 | **Solicitar servicio (falta diseñar)** |
-| HU-CLI-007 | Configurar mis notificaciones y ver mi perfil | — | R3 | Configuración, Mi perfil |
+| HU-CLI-007 | Configurar mis notificaciones y ver mi perfil | Preferencias por **empresa** (no por usuario): correo "técnico en camino" y "certificado por vencer", encendidos por defecto (notifications-service, 2026-12-10). Pendiente: resumen mensual por correo y push | R3 | Mi perfil → Avisos por correo |
 
 ## Público y transversales
 | ID | Historia | Reglas | Entrega | Pantalla |
